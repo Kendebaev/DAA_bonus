@@ -1,0 +1,13 @@
+{
+  "graphName": "City Network - 6 Vertices",
+  "edges": [
+    { "source": "A", "destination": "C", "weight": 1 },
+    { "source": "C", "destination": "D", "weight": 2 },
+    { "source": "D", "destination": "E", "weight": 3 },
+    { "source": "A", "destination": "B", "weight": 4 },
+    { "source": "B", "destination": "D", "weight": 5 },
+    { "source": "E", "destination": "F", "weight": 6 },
+    { "source": "C", "destination": "E", "weight": 7 },
+    { "source": "D", "destination": "F", "weight": 8 }
+  ]
+}
